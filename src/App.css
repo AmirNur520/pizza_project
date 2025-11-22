@@ -1,0 +1,144 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #fff0cc, #ffe0b3, #ffd699);
+}
+.preloader {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #fff5e1;
+  animation: block 0.4s ease;
+}
+.spinner__block {
+  font-size: 4rem;
+  animation: spin 1s linear infinite;
+}
+@keyframes block {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.header__block {
+  background: linear-gradient(90deg, #ffb84d, #ff944d);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  margin-bottom: 20px;
+}
+.logo__block {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.logo__block h1 {
+  font-size: 2.6rem;
+  letter-spacing: 1px;
+}
+.logo__img {
+  width: 200px;
+  background: #FFFFFF;
+  border-radius: 50%;
+}
+.input__block {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 7px;
+  font-size: 1.2rem;
+  transition: 0.3;
+}
+.input__block:focus {
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+  outline: none;
+}
+.btn-show, .btn-logout {
+  padding: 10px 15px;
+  border: none;
+  font-size: 1.2rem;
+  border-radius: 25px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.btn-show:hover, .btn-logout:hover {
+  background: #ffe0b3;
+}
+.btn-show:active, .btn-logout:active {
+  transform: scale(0.95);
+}
+.footer__block {
+  background: linear-gradient(90deg, #ffb84d, #ff944d);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+}
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer__logo p {
+  font-size: 1.3rem;
+  margin-left: 20px;
+}
+.footer__img {
+  width: 200px;
+  border-radius: 50%;
+}
+.footer__copy {
+  font-size: 1.3rem;
+}
+@media screen and (max-width: 768px) {
+  .header__block {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .input__block {
+    width: 80%;
+  }
+  .btn-show, .btn-logout {
+    width: 45%;
+  }
+  .footer__block {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
+@media screen and (max-width: 480px) {
+  .header__block {
+    flex-direction: column;
+    align-items: center;
+  }
+  .logo__block {
+    flex-direction: column;
+  }
+  .input__block {
+    width: 90%;
+  }
+  .btn-show, .btn-logout {
+    width: 100%;
+  }
+  .footer__logo {
+    flex-direction: column;
+  }
+}

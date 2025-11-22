@@ -1,0 +1,74 @@
+.auth__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #ffe08a, #ffb84d);
+}
+.auth__form {
+    background: #FFFFFF;
+    padding: 30px;
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    animation: register 0.7s ease forwards;
+}
+@keyframes register {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+.register__input {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: 1px solid #AAAAAA;
+    font-size: 1.2rem;
+    outline: none;
+    width: 250px;
+    transition: 0.3s;
+}
+.register__input:focus {
+    border-color: #ff944d;
+    box-shadow: 0 0 5px rgba(255, 148, 77, 0.5);
+}
+.btn-acc {
+    background: linear-gradient(90deg, #ffb84d, #ff944d);
+    color: #FFFFFF;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+.btn-acc:hover {
+    background: linear-gradient(90deg, #ff944d, #ff7f00);
+    transform: scale(1.05);
+}
+.btn-acc:active {
+    transform: scale(0.95);
+}
+.switch__text {
+    color: #444444;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-align: center;
+}
+.switch__text a {
+    color: #6b4eff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+.switch__text a:hover {
+    text-decoration: underline;
+}
